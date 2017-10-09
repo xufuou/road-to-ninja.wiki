@@ -30,6 +30,6 @@ Change ASLR
 ```bash
 # sysctl -w kernel.randomize_va_space=0
 
-# echo 2 > /proc/sys/kernel/randomize_va_space
+# echo 0 > /proc/sys/kernel/randomize_va_space
 ```
 
