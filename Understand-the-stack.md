@@ -11,7 +11,7 @@ Basically, the stack is an area of dwords (32-bit data areas) in memory at run-t
 ## Use cases
 
 * [Preserve register values in functions](#preserve-register-values-in-functions).
-* Preserve data in memory.
+* [Preserve data in memory](#preserve-data-in-memory).
 * Move data around without using registers.
 * Reverse data order.
 * Call other functions and return back afterward.
