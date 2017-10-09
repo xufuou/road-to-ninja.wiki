@@ -3,13 +3,13 @@ Welcome to the learning-reverse wiki!
 
 # Table of contents
 
-1. Understanding the stack 
-2. Understanding the memory
+1. Understanding the memory 
+2. Understanding the stack 
 3. Assembly Registers
-4. Assembly cheatsheet
+4. [Assembly IA32 cheatsheet](https://www.cs.swarthmore.edu/~kwebb/cs31/s16/IA32_Cheat_Sheet.pdf)
 5. Disassemble tools 
-   * GDB cheatsheet
-   * GDB Peda
+   * [GDB cheatsheet](http://darkdust.net/files/GDB%20Cheat%20Sheet.pdf)
+   * [GDB Peda](https://github.com/longld/peda)
 6. Exploitation tools
 
 
