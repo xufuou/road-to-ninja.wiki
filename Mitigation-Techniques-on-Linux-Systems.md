@@ -7,7 +7,7 @@ Common mitigations techniques:
 
 Except for ASLR, which effects system-wide configuration, all of the other techniques are user-space mitigation features that have to be enabled on a per-binary basis.
 
-## ASLR - Address Space Layout Randomization
+## Address Space Layout Randomization (ASLR)
 
 Enables randomization of various memory allocation segments (stack, mmap, exec, brk, and vdso). When enabled, each invocation of a binary will have its memory allocations randomized within the available virtual address space on the system. As such, an exploit technique like [Ret2libc](https://en.wikipedia.org/wiki/Return-to-libc_attack), that requires static memory addresses of common library functions, is no longer effective.
 
@@ -32,4 +32,8 @@ Change ASLR
 
 # echo 0 > /proc/sys/kernel/randomize_va_space
 ```
+
+## Non-Executable Bit (NX)
+
+This feature disallows code execution from marked memory pages/segments. It is also referred to as W\^X (W XOR X) due to the fact that the pages marked with this feature could either be writable or executable but not both at the same time. When enabled, a process’s memory allocations, that do not contain instructions, will have only rw- permissions assigned to them by default. As such, even if an attacker successfully injects code into a writable memory region through an overflow bug, an attempt to execute code from this section would still fail. NX is enabled through the MMU by setting bit 63 of the page directory entry. The important thing to note here is that this feature is available only on those systems that have 64-bit capability or on those systems that use a [PAE-enabled kernel](https://en.wikipedia.org/wiki/Physical_Address_Extension). This is because on a regular 32bit kernel without PAE support, a page directory entry is just 32bit wide and hence there is no room to store additional meta-information about memory pages it points to. The Execshield and Grsecurity set of kernel patches could also be used to simulate this behavior when the above requirements could not be met:
 
