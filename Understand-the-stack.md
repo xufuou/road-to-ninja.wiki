@@ -27,6 +27,15 @@ The registers store data elements for processing without having to access the me
 
 #### Processor Registers
 
+There are **ten** 32-bit and **six** 16-bit processor registers in IA-32 architecture. The registers are grouped into three categories:
+* General registers. 
+  * Data registers.
+  * Pointer registers.
+  * Index registers.
+* Control registers.
+* Segment registers.
+
+
 ### [Preserve register values in functions](#preserve-register-values-in-functions)
 ### [Preserving data in memory](#preserve-data-in-memory)
 
