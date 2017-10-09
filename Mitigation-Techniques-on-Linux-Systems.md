@@ -16,7 +16,20 @@ The randomize_va_space kernel parameter defines system-wide configuration settin
 * **1**: ASLR is turned ON (stack randomization)
 * **2**: ASLR is turned ON (stack, heap, and mmap allocation randomization)
 
+Check ASLR
 ```bash
 # sysctl kernel.randomize_va_space
 kernel.randomize_va_space = 2
+
+# cat /proc/sys/kernel/randomize_va_space
+2
 ```
+
+Change ASLR
+
+```bash
+# sysctl -w kernel.randomize_va_space=0
+
+# echo 2 > /proc/sys/kernel/randomize_va_space
+```
+
