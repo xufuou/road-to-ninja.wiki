@@ -44,6 +44,4 @@ While compiling with gcc we can pass the following flag to request the linker to
 ```-z execstack```
 
 
-
-
-
+# Stack Canaries / Stack-Smashing Protection (SSP)
