@@ -53,10 +53,10 @@ The following options enable/disable this check:
 * enable checks for functions with character buffers of size 8B or higher
   ```-fstack-protector```
 * enable checks for all functions (recommended)
-  ```-fstack-protector-all: ```
+  ```-fstack-protector-all ```
 * disable stack protection checks
-  ```-fno-stack-protector: ```
+  ```-fno-stack-protector ```
 * emit warnings for all unprotected functions (recommended)
   ```-Wstack-protector```
-* modifies the default 8B buffer lengthGCC versions 4.x include SSP techniques in their native implementations. Prior 3.x versions had this feature enabled through a patch.
+* modifies the default 8B buffer length. GCC versions 4.x include SSP techniques in their native implementations. Prior 3.x versions had this feature enabled through a patch.
   ```--param=ssp-buffer-size=<size_in_bytes>```
