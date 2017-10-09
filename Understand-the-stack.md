@@ -17,9 +17,22 @@ Basically, the stack is an area of dwords (32-bit data areas) in memory at run-t
 * Call other functions and return back afterward.
 * Pass parameters to functions.
 
-## [Preserve register values in functions](#preserve-register-values-in-functions)
-## [Preserving data in memory](#preserve-data-in-memory)
+### Assembly - Registers
+
+Processor operations mostly involve processing data. This data can be stored in memory and accessed from thereon. However, reading data from and storing data into memory slows down the processor, as it involves complicated processes of sending the data request across the control bus and into the memory storage unit and getting the data through the same channel.
+
+To speed up the processor operations, the processor includes some internal memory storage locations, called registers.
+
+The registers store data elements for processing without having to access the memory. A limited number of registers are built into the processor chip.
+
+#### Processor Registers
+
+### [Preserve register values in functions](#preserve-register-values-in-functions)
+### [Preserving data in memory](#preserve-data-in-memory)
+
 
 # References
 
 [Understand the stack](http://www.godevtool.com/GoasmHelp/usstack1.htm#presr)
+[Understanding the stack](https://www.cs.umd.edu/class/sum2003/cmsc311/Notes/Mips/stack.html)
+[Assembly Registers](https://www.tutorialspoint.com/assembly_programming/assembly_registers.htm)
