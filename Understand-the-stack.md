@@ -18,6 +18,7 @@ Basically, the stack is an area of dwords (32-bit data areas) in memory at run-t
 * Pass parameters to functions.
 
 ## [Preserve register values in functions](#preserve-register-values-in-functions)
+## [Preserving data in memory](#preserve-data-in-memory)
 
 # References
 
