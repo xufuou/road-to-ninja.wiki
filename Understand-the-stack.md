@@ -17,7 +17,7 @@ Basically, the stack is an area of dwords (32-bit data areas) in memory at run-t
 * Call other functions and return back afterward.
 * Pass parameters to functions.
 
-### Assembly - Registers
+## Assembly - Registers
 
 Processor operations mostly involve processing data. This data can be stored in memory and accessed from thereon. However, reading data from and storing data into memory slows down the processor, as it involves complicated processes of sending the data request across the control bus and into the memory storage unit and getting the data through the same channel.
 
