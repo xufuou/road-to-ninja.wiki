@@ -8,7 +8,7 @@ Welcome to the learning-reverse wiki!
 3. Assembly registers
 4. Assembly cheatsheet
 5. Disassemble tools 
-  i. GDB cheatsheet
+   i. GDB cheatsheet
   ii. GDB Peda
 6. Exploitation tools
 
