@@ -34,5 +34,7 @@ The registers store data elements for processing without having to access the me
 # References
 
 [Understand the stack](http://www.godevtool.com/GoasmHelp/usstack1.htm#presr)
+
 [Understanding the stack](https://www.cs.umd.edu/class/sum2003/cmsc311/Notes/Mips/stack.html)
+
 [Assembly Registers](https://www.tutorialspoint.com/assembly_programming/assembly_registers.htm)
