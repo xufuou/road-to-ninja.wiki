@@ -1,6 +1,7 @@
 Common mitigations techniques:
 * ASLR
 * NX
+* Stack Canaries
 * FORTIFY_SOURCE
 * RELRO
 * PIE
@@ -45,3 +46,5 @@ While compiling with gcc we can pass the following flag to request the linker to
 
 
 # Stack Canaries / Stack-Smashing Protection (SSP)
+
+Stack Canaries are a protection feature that safeguard critical program metadata information located on call stack. When enabled, a random canary value is placed on the stack, just below the saved registers from the function prologue. Before a program returns control to its parent, the saved canary value is checked. Any attempts to overwrite the saved return address on the stack will also overwrite the saved cookie and as such the above check would fail. In such cases, the __stack_chk_fail function is called, which displays a friendly stack smashing detected message and aborts the execution of the program.This mitigation technique also reorders the placement of local variables on the stack. This is done to ensure that any variable, that directly influences the program control and redirects its normal flow, is placed below a buffer that accepts user-supplied input. Such a placement prevents overwriting of variables placed adjacent to buffers. To read more about other such novel ideas implemented in this protection technique, visit this link: SSP
