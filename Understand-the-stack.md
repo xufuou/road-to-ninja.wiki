@@ -32,8 +32,11 @@ There are **ten** 32-bit and **six** 16-bit processor registers in IA-32 archite
   * Data registers.
   * Pointer registers.
   * Index registers.
-* Control registers.
+* Control registers - the combination of instruction pointer register and flags registers.
 * Segment registers.
+  * Code Segment.
+  * Data Segment.
+  * Stack Segment.
 
 
 ### [Preserve register values in functions](#preserve-register-values-in-functions)
