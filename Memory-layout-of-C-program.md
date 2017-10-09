@@ -1,5 +1,23 @@
-# Introduction
+# The stack
+
+Basically, the stack is an area of dwords (32-bit data areas) in memory at run-time which your application can use to store data temporarily. It has certain features and real advantages over other types of memory storage (data sections and run-time memory areas).
+
+## Advantages
+
+* The processor writes to and reads from the stack very rapidly since it is optimised to do so.
+* The simple instructions **PUSH** and **POP** can be used to write to and read from the stack, and these instructions are very compact being only one byte each when using registers or five bytes when using memory labels or pointers to memory addresses.
+* Under Windows, the stack is enlarged dynamically at run-time in 4K chunks. This avoids memory wastage.
+
+## Use cases
+
+* Preserve register values in functions.
+* Preserve data in memory.
+* Move data around without using registers.
+* Reverse data order.
+* Call other functions and return back afterwards.
+* Pass parameters to functions.
 
 # References
 
 [1] [Buffer Overflow Exploit](https://dhavalkapil.com/blogs/Buffer-Overflow-Exploit/)
+[2] [Understand the stack](http://www.godevtool.com/GoasmHelp/usstack1.htm#presr)
