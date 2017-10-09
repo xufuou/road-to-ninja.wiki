@@ -20,3 +20,4 @@ There are **ten** 32-bit and **six** 16-bit processor registers in IA-32 archite
   * Stack Segment.
 
 # References
+[Assembly Registers](https://www.tutorialspoint.com/assembly_programming/assembly_registers.htm)
