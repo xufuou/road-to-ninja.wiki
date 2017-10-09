@@ -37,9 +37,13 @@ Change ASLR
 
 This feature disallows code execution from marked memory pages/segments. It is also referred to as W\^X (W XOR X) due to the fact that the pages marked with this feature could either be writable or executable but not both at the same time. When enabled, a process’s memory allocations, that do not contain instructions, will have only rw- permissions assigned to them by default. As such, even if an attacker successfully injects code into a writable memory region through an overflow bug, an attempt to execute code from this section would still fail. NX is enabled through the MMU by setting bit 63 of the page directory entry. The important thing to note here is that this feature is available only on those systems that have 64-bit capability or on those systems that use a [PAE-enabled kernel](https://en.wikipedia.org/wiki/Physical_Address_Extension). This is because on a regular 32-bit kernel without PAE support, a page directory entry is just 32-bit wide and hence there is no room to store additional meta-information about memory pages it points to. The [Exec Shield](https://en.wikipedia.org/wiki/Exec_Shield) and [Grsecurity](https://en.wikipedia.org/wiki/Grsecurity) set of kernel patches could also be used to simulate this behavior when the above requirements could not be met.
 
-While compiling with gcc we can pass the following flags:
+The default command-line from gcc disables executable stack markings enabling safeguards and makes an application immune to stack-based execution and other such attacks even if the developer fails to include them during compilation.
 
-* **-z execstack:** request the linker to mark program stack as executable
-* **-z noexecstack:** request the linker to mark program stack as non-executable (recommended)
+While compiling with gcc we can pass the following flag to request the linker to mark program stack as executable.
+
+```-z execstack```
+
+
+
 
 
