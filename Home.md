@@ -11,7 +11,7 @@ Welcome to the learning-reverse wiki!
    * https://academic.macewan.ca/boersn/images/quickref-20121215.pdf
 5. Disassemble tools 
    * [GDB cheatsheet](http://darkdust.net/files/GDB%20Cheat%20Sheet.pdf)
-   * [GDB Peda](https://github.com/longld/peda)
+   * [GDB Peda commands](http://ropshell.com/peda/Linux_Interactive_Exploit_Development_with_GDB_and_PEDA_Slides.pdf)
 6. Exploitation tools
 
 
